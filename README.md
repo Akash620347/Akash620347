@@ -12,7 +12,7 @@
 ---
 
 # 💫 About Me:
-Results-driven **Java Full Stack Developer** with **2+ years (3 Years)** of experience designing and building secure, high-performance web applications and distributed architectures.
+Results-driven **Java Full Stack Developer** with **(3 Years)** of experience designing and building secure, high-performance web applications and distributed architectures.
 
 - 💼 Currently working as a **Java Full Stack Developer** at **Taomish India Pvt. Limited**.
 - 🔭 Core expertise in developing scalable **Spring Boot microservices**, RESTful APIs, and responsive **Angular** frontends.
